@@ -1,12 +1,12 @@
 import React from "react";
-import { SafeAreaView, StyleSheet, StatusBar, Platform } from "react-native";
-import { WebView } from "react-native-webview";
+import {SafeAreaView, StyleSheet, StatusBar, Platform} from "react-native";
+import {WebView} from "react-native-webview";
 
 export default function App() {
     return (
         <SafeAreaView style={styles.safe}>
             <WebView
-                source={{ uri: "https://www.google.com" }}
+                source={{uri: "https://www.google.com"}}
                 style={styles.webview}
                 startInLoadingState={true}
                 javaScriptEnabled={true}
